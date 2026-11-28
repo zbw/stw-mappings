@@ -14049,7 +14049,7 @@
         "issueLabel": { "type": "literal" , "value": "#516" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
         "wdExists": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1751885" } ,
-        "wdExistsLabel": { "type": "literal" , "value": "Produktionsprogramm | Master production schedule" }
+        "wdExistsLabel": { "type": "literal" , "value": "Produktionsprogramm | master production schedule" }
       } ,
       { 
         "ln": { "type": "literal" , "value": "1085" } ,
