@@ -9040,7 +9040,7 @@
         "stwLabel": { "type": "literal" , "value": "Wissen | Knowledge" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q5409756" } ,
-        "wdLabel": { "type": "literal" , "value": " | embodied knowledge" } ,
+        "wdLabel": { "type": "literal" , "value": " | " } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/324" } ,
         "issueLabel": { "type": "literal" , "value": "#324" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
