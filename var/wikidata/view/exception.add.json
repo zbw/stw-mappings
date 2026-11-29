@@ -1192,7 +1192,7 @@
         "stwLabel": { "type": "literal" , "value": "Krebstiere | Crustacea" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1211742" } ,
-        "wdLabel": { "type": "literal" , "value": "Krebs | crayfish" } ,
+        "wdLabel": { "type": "literal" , "value": "Flusskrebs | crayfish" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/78" } ,
         "issueLabel": { "type": "literal" , "value": "#78" } ,
         "note": { "type": "literal" , "value": "Mehrfach-Match in WD" } ,
