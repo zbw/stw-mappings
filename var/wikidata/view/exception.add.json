@@ -7324,7 +7324,7 @@
         "stwLabel": { "type": "literal" , "value": "Frühwarnsystem | Early warning system" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1748655" } ,
-        "wdLabel": { "type": "literal" , "value": "strategische Frühaufklärung | corporate foresight" } ,
+        "wdLabel": { "type": "literal" , "value": "strategische Frühaufklärung | strategic foresight" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/265" } ,
         "issueLabel": { "type": "literal" , "value": "#265" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
@@ -47463,7 +47463,7 @@
         "wdLabel": { "type": "literal" , "value": "Nichtbank | non-bank" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/" } ,
         "issueLabel": { "type": "literal" , "value": " " } ,
-        "note": { "type": "literal" , "value": "Mehrfach" } ,
+        "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
         "wdExists": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1416636" } ,
         "wdExistsLabel": { "type": "literal" , "value": "Finanzunternehmen | non-banking financial company" }
       } ,
@@ -47476,9 +47476,33 @@
         "wdLabel": { "type": "literal" , "value": "Zollverwaltung | customs agency" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/" } ,
         "issueLabel": { "type": "literal" , "value": " " } ,
-        "note": { "type": "literal" , "value": "Mehrfach" } ,
+        "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
         "wdExists": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q52389" } ,
         "wdExistsLabel": { "type": "literal" , "value": "Zoll | tariff" }
+      } ,
+      { 
+        "ln": { "type": "literal" , "value": "3668" } ,
+        "stw": { "type": "uri" , "value": "http://zbw.eu/stw/descriptor/30689-0" } ,
+        "stwLabel": { "type": "literal" , "value": "Nahrungsmittelprogramm | Nutrition program" } ,
+        "relation": { "type": "literal" , "value": "<" } ,
+        "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q56396012" } ,
+        "wdLabel": { "type": "literal" , "value": "Ernährungspolitik | nutrition policy" } ,
+        "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/" } ,
+        "issueLabel": { "type": "literal" , "value": " " } ,
+        "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
+        "wdExistsLabel": { "type": "literal" , "value": " | " }
+      } ,
+      { 
+        "ln": { "type": "literal" , "value": "3669" } ,
+        "stw": { "type": "uri" , "value": "http://zbw.eu/stw/descriptor/30699-4" } ,
+        "stwLabel": { "type": "literal" , "value": "Kreditangebot | Credit supply" } ,
+        "relation": { "type": "literal" , "value": "^" } ,
+        "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1345925" } ,
+        "wdLabel": { "type": "literal" , "value": "Kreditgeber | " } ,
+        "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/" } ,
+        "issueLabel": { "type": "literal" , "value": " " } ,
+        "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
+        "wdExistsLabel": { "type": "literal" , "value": " | " }
       }
     ]
   }

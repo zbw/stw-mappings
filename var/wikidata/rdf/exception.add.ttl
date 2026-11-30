@@ -3663,3 +3663,5 @@ stw:30627-1 skos:closeMatch wd:Q138422 .
 stw:30597-5 skos:broadMatch wd:Q33685 .
 stw:30473-2 skos:closeMatch wd:Q1291453 .
 stw:10710-5 skos:relatedMatch wd:Q182290 .
+stw:30689-0 skos:broadMatch wd:Q56396012 .
+stw:30699-4 skos:relatedMatch wd:Q1345925 .
