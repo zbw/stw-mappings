@@ -555,7 +555,7 @@
         "stwLabel": { "type": "literal" , "value": "Lampe | Lamp" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q47616" } ,
-        "wdLabel": { "type": "literal" , "value": "Glühlampe | incandescent light bulb" } ,
+        "wdLabel": { "type": "literal" , "value": "Glühlampe | la bombilla" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/59" } ,
         "issueLabel": { "type": "literal" , "value": "#59" } ,
         "note": { "type": "literal" , "value": "Mehrfach-Match in WD" } ,
