@@ -22002,7 +22002,7 @@
         "stwLabel": { "type": "literal" , "value": "Zwangsvollstreckung | Foreclosure" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q231686" } ,
-        "wdLabel": { "type": "literal" , "value": "Zwangsversteigerung | court auction" } ,
+        "wdLabel": { "type": "literal" , "value": "Zwangsversteigerung | forced court auction" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/807" } ,
         "issueLabel": { "type": "literal" , "value": "#807" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
