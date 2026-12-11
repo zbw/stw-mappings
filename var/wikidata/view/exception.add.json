@@ -34143,7 +34143,7 @@
         "stwLabel": { "type": "literal" , "value": "Parteiensystem | Party system" } ,
         "relation": { "type": "literal" , "value": "^" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1645034" } ,
-        "wdLabel": { "type": "literal" , "value": "Parteiverbot | party prohibition" } ,
+        "wdLabel": { "type": "literal" , "value": "Parteiverbot | restrictions on political parties" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/1309" } ,
         "issueLabel": { "type": "literal" , "value": "#1309" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
