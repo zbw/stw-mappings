@@ -26152,7 +26152,7 @@
         "stwLabel": { "type": "literal" , "value": "Herdenverhalten | Herding" } ,
         "relation": { "type": "literal" , "value": "*" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q6031027" } ,
-        "wdLabel": { "type": "literal" , "value": "Information cascade | Information cascade" } ,
+        "wdLabel": { "type": "literal" , "value": "Information cascade | information cascade" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/975" } ,
         "issueLabel": { "type": "literal" , "value": "#975" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
