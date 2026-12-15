@@ -27159,7 +27159,7 @@
         "stwLabel": { "type": "literal" , "value": "Radikalismus | Radicalism" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1129409" } ,
-        "wdLabel": { "type": "literal" , "value": "Linksextremismus | far-left politics" } ,
+        "wdLabel": { "type": "literal" , "value": "Linksextremismus | far-left" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/1017" } ,
         "issueLabel": { "type": "literal" , "value": "#1017" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
