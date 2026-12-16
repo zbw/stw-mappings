@@ -8468,7 +8468,7 @@
         "stwLabel": { "type": "literal" , "value": "Arbeitsorganisation | Work organization" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q629134" } ,
-        "wdLabel": { "type": "literal" , "value": "Arbeitssystemplanung | Work system planning" } ,
+        "wdLabel": { "type": "literal" , "value": "Arbeitsvorbereitung | work scheduling" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/305" } ,
         "issueLabel": { "type": "literal" , "value": "#305" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
