@@ -31013,7 +31013,7 @@
         "stwLabel": { "type": "literal" , "value": "Arbeitslosigkeit | Unemployment" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q28790169" } ,
-        "wdLabel": { "type": "literal" , "value": "Arbeitsloser | unemployed" } ,
+        "wdLabel": { "type": "literal" , "value": "Arbeitsloser | unemployed person" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/1170" } ,
         "issueLabel": { "type": "literal" , "value": "#1170" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
