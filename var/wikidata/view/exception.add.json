@@ -932,12 +932,12 @@
         "stwLabel": { "type": "literal" , "value": "Birne | Pear" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q146281" } ,
-        "wdLabel": { "type": "literal" , "value": "Kultur-Birne | Pyrus communis" } ,
+        "wdLabel": { "type": "literal" , "value": "Kultur-Birne | common pear" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/70" } ,
         "issueLabel": { "type": "literal" , "value": "#70" } ,
         "note": { "type": "literal" , "value": "Mehrfach-Match in WD" } ,
         "wdExists": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q434" } ,
-        "wdExistsLabel": { "type": "literal" , "value": "Birnen | Pyrus" }
+        "wdExistsLabel": { "type": "literal" , "value": "Birnen | pear tree" }
       } ,
       { 
         "ln": { "type": "literal" , "value": "74" } ,
