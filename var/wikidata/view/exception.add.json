@@ -15071,7 +15071,7 @@
         "stwLabel": { "type": "literal" , "value": "Kooperative Führung | Participative leadership" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q1588007" } ,
-        "wdLabel": { "type": "literal" , "value": "Harzburger Modell | " } ,
+        "wdLabel": { "type": "literal" , "value": "Harzburger Modell | Harzburg Model" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/551" } ,
         "issueLabel": { "type": "literal" , "value": "#551" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
