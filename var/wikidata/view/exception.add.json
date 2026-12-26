@@ -12016,7 +12016,7 @@
         "stwLabel": { "type": "literal" , "value": "Website | Website" } ,
         "relation": { "type": "literal" , "value": ">" } ,
         "wd": { "type": "uri" , "value": "http://www.wikidata.org/entity/Q11439" } ,
-        "wdLabel": { "type": "literal" , "value": "Homepage | home page" } ,
+        "wdLabel": { "type": "literal" , "value": "Homepage | http://esb111.com" } ,
         "issue": { "type": "uri" , "value": "https://github.com/zbw/stw-mappings/issues/428" } ,
         "issueLabel": { "type": "literal" , "value": "#428" } ,
         "note": { "type": "literal" , "value": "Mehrfachmatch" } ,
